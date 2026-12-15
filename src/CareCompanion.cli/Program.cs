@@ -12,7 +12,8 @@ var s = config.GetSection("Foundry").Get<FoundrySettings>()!;
 await (args.FirstOrDefault() switch
 {
     //"ModelHealthCheck" => ModelHealthCheck.RunAsync(s),
-    // "PatientServicesChat" => PatientServicesChat.RunAsync(s), 
+    // "PatientServicesChat" => PatientServicesChat.RunAsync(s), PolicyAssistant
     "SchedulingAssistant" => SchedulingAssistant.RunAsync(s),
+    "PolicyAssistant" => PolicyAssistant.RunAsync(s),
     var other => throw new ArgumentException($"Unknown lab '{other}'. Try: dotnet run -- ModelHealthCheck")
 });

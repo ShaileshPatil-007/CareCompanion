@@ -1,4 +1,5 @@
-﻿using CareCompanion.cli.scenarios;
+﻿using CareCompanion.cli;
+using CareCompanion.cli.scenarios;
 using CareCompanion.Core;
 using Microsoft.Extensions.Configuration;
 
@@ -11,6 +12,7 @@ var s = config.GetSection("Foundry").Get<FoundrySettings>()!;
 await (args.FirstOrDefault() switch
 {
     //"ModelHealthCheck" => ModelHealthCheck.RunAsync(s),
-     "PatientServicesChat" => PatientServicesChat.RunAsync(s), 
+    // "PatientServicesChat" => PatientServicesChat.RunAsync(s), 
+    "SchedulingAssistant" => SchedulingAssistant.RunAsync(s),
     var other => throw new ArgumentException($"Unknown lab '{other}'. Try: dotnet run -- ModelHealthCheck")
 });

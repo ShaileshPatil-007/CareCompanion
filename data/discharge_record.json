@@ -1,0 +1,37 @@
+{
+  "patientName": "Maria Rivera",
+  "dischargeDate": "2026-07-15",
+  "diagnosis": "Coronary artery disease; status post percutaneous coronary intervention (drug-eluting stent, LAD).",
+  "medications": [
+    {
+      "name": "Aspirin",
+      "dose": "81 mg",
+      "schedule": "once daily"
+    },
+    {
+      "name": "Clopidogrel",
+      "dose": "75 mg",
+      "schedule": "once daily (do not miss doses)"
+    },
+    {
+      "name": "Atorvastatin",
+      "dose": "40 mg",
+      "schedule": "once nightly"
+    },
+    {
+      "name": "Metoprolol succinate",
+      "dose": "25 mg",
+      "schedule": "once daily"
+    }
+  ],
+  "followUp": {
+    "department": "Cardiology clinic (Dr. Chen)",
+    "timeframe": "in 2 weeks"
+  },
+  "warningSigns": [
+    "Chest pain or pressure",
+    "Shortness of breath",
+    "Bleeding or swelling at the wrist access site",
+    "Fainting"
+  ]
+}

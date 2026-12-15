@@ -15,5 +15,7 @@ await (args.FirstOrDefault() switch
     // "PatientServicesChat" => PatientServicesChat.RunAsync(s), PolicyAssistant
     "SchedulingAssistant" => SchedulingAssistant.RunAsync(s),
     "PolicyAssistant" => PolicyAssistant.RunAsync(s),
+    "DischargeNoteExtractor" => DischargeNoteExtractor.RunAsync(s),
+    "DischargeRecordBuilder" => DischargeRecordBuilder.RunAsync(s),
     var other => throw new ArgumentException($"Unknown lab '{other}'. Try: dotnet run -- ModelHealthCheck")
 });

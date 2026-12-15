@@ -1,16 +1,4 @@
 <Solution>
-  <Folder Name="/data/">
-    <File Path="../../Users/patil/Downloads/CARECOMPANION/CARECOMPANION/data/appointments.json" />
-    <File Path="../../Users/patil/Downloads/CARECOMPANION/CARECOMPANION/data/discharge_note.md" />
-    <File Path="../../Users/patil/Downloads/CARECOMPANION/CARECOMPANION/data/discharge_note.pdf" />
-    <File Path="../../Users/patil/Downloads/CARECOMPANION/CARECOMPANION/data/discharge_note_source.txt" />
-    <File Path="../../Users/patil/Downloads/CARECOMPANION/CARECOMPANION/data/patients.json" />
-  </Folder>
-  <Folder Name="/data/policies/">
-    <File Path="../../Users/patil/Downloads/CARECOMPANION/CARECOMPANION/data/policies/billing_faq.md" />
-    <File Path="../../Users/patil/Downloads/CARECOMPANION/CARECOMPANION/data/policies/discharge_process.md" />
-    <File Path="../../Users/patil/Downloads/CARECOMPANION/CARECOMPANION/data/policies/visiting_hours.md" />
-  </Folder>
   <Folder Name="/Solution Items/">
     <File Path="README.md" />
   </Folder>

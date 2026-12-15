@@ -36,8 +36,22 @@ namespace CareCompanion.Core
             var args = string.Join(", ", context.Arguments?.Select(a => $"{a.Key}={a.Value}") ?? []);
             Console.ForegroundColor = ConsoleColor.DarkGray;
             Console.WriteLine($"  [tool] {context.Function.PluginName}.{context.Function.Name}({args})");
-            Console.ResetColor();
-            await next(context);
+            try
+            {
+                await next(context);
+                var result = context.Result?.ToString() ?? "(null)";
+                Console.WriteLine($"  [result] {(result.Length > 200 ? result[..200] + "..." : result)}");
+            }
+            catch (Exception ex)
+            {
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine($"  [error] {ex}");
+                throw;
+            }
+            finally
+            {
+                Console.ResetColor();
+            }
         }
     }
 

@@ -1,0 +1,16 @@
+﻿using CareCompanion.cli.scenarios;
+using CareCompanion.Core;
+using Microsoft.Extensions.Configuration;
+
+var config = new ConfigurationBuilder()
+    .SetBasePath(AppContext.BaseDirectory)
+    .AddJsonFile("appsettings.json")
+    .Build();
+var s = config.GetSection("Foundry").Get<FoundrySettings>()!;
+
+await (args.FirstOrDefault() switch
+{
+    //"ModelHealthCheck" => ModelHealthCheck.RunAsync(s),
+     "PatientServicesChat" => PatientServicesChat.RunAsync(s), 
+    var other => throw new ArgumentException($"Unknown lab '{other}'. Try: dotnet run -- ModelHealthCheck")
+});

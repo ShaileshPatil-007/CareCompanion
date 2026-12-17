@@ -18,5 +18,6 @@ await (args.FirstOrDefault() switch
     "DischargeNoteExtractor" => DischargeNoteExtractor.RunAsync(s),
     "DischargeRecordBuilder" => DischargeRecordBuilder.RunAsync(s),
     "CareTeamCoordinator" => CareTeamCoordinator.RunAsync(s),
+    "AfterVisitSummaryPipeline" => AfterVisitSummaryPipeline.RunAsync(s),
     var other => throw new ArgumentException($"Unknown lab '{other}'. Try: dotnet run -- ModelHealthCheck")
 });

@@ -203,4 +203,4 @@ The scenario is inspired by a Microsoft Foundry healthcare lab written in Python
 
 ---
 
-© 2026 [Your Name]. Shared for portfolio and demonstration purposes. Not licensed for reuse without permission.
+© 2026 Shailesh Patil. Shared for portfolio and demonstration purposes. Not licensed for reuse without permission.

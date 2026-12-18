@@ -36,6 +36,7 @@ namespace CareCompanion.Core
             var args = string.Join(", ", context.Arguments?.Select(a => $"{a.Key}={a.Value}") ?? []);
             Console.ForegroundColor = ConsoleColor.DarkGray;
             Console.WriteLine($"  [tool] {context.Function.PluginName}.{context.Function.Name}({args})");
+            ToolCallLog.Add($"{context.Function.PluginName}.{context.Function.Name}");
             try
             {
                 await next(context);

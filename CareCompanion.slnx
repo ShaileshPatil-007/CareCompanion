@@ -3,6 +3,7 @@
     <File Path="README.md" />
   </Folder>
   <Folder Name="/src/">
+    <Project Path="src/CareCompanion.Api/CareCompanion.Api.csproj" />
     <Project Path="src/CareCompanion.cli/CareCompanion.cli.csproj" />
     <Project Path="src/CareCompanion.Core/CareCompanion.Core.csproj" />
   </Folder>
